@@ -1,0 +1,30 @@
+[project]
+name = "linux-devops-mcp-agent"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Paulo Vitor", email = "paulounsquadron@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "langchain-core>=1.8.5",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.25",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "mcp[cli]>=2.3.0",
+    "psutil>=7.2.2",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+linux-devops-mcp-agent = "linux_devops_mcp_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
